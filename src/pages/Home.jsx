@@ -1,7 +1,6 @@
 import React from 'react'
 import Ebg from '../assets/images/bg-L1.svg'
 import Card from '../components/common/Card'
-import { FaCar, FaTshirt, FaHandshake } from "react-icons/fa"
 import { FaLaptopMedical } from "react-icons/fa";
 const Home = () => {
     return (
